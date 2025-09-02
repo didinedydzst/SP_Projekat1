@@ -1,0 +1,89 @@
+7/26/2025 6:15:35 PM: Request: GET / HTTP/1.1
+7/26/2025 6:15:35 PM: Request: GET /favicon.ico HTTP/1.1
+7/26/2025 6:15:57 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:15:57 PM: Fetching API data for Belgrade
+7/26/2025 6:15:58 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:15:58 PM: Cache hit for Belgrade
+7/26/2025 6:16:04 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:16:04 PM: Cache hit for Belgrade
+7/26/2025 6:16:04 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:16:04 PM: Cache hit for Belgrade
+7/26/2025 6:16:06 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:16:06 PM: Cache hit for Belgrade
+7/26/2025 6:16:44 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:16:44 PM: Cache hit for Belgrade
+7/26/2025 6:18:08 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:18:08 PM: Fetching API data for Belgrade
+7/26/2025 6:18:08 PM: API error: The remote server returned an error: (401) Unauthorized.
+7/26/2025 6:18:09 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:18:09 PM: Fetching API data for Belgrade
+7/26/2025 6:18:09 PM: API error: The remote server returned an error: (401) Unauthorized.
+7/26/2025 6:18:09 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:18:09 PM: Fetching API data for Belgrade
+7/26/2025 6:18:09 PM: API error: The remote server returned an error: (401) Unauthorized.
+7/26/2025 6:18:09 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:18:09 PM: Fetching API data for Belgrade
+7/26/2025 6:18:10 PM: API error: The remote server returned an error: (401) Unauthorized.
+7/26/2025 6:18:12 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:18:12 PM: Fetching API data for Belgrade
+7/26/2025 6:18:12 PM: API error: The remote server returned an error: (401) Unauthorized.
+7/26/2025 6:18:12 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:18:12 PM: Fetching API data for Belgrade
+7/26/2025 6:18:12 PM: API error: The remote server returned an error: (401) Unauthorized.
+7/26/2025 6:18:18 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:18:18 PM: Fetching API data for Belgrade
+7/26/2025 6:18:18 PM: API error: The remote server returned an error: (401) Unauthorized.
+7/26/2025 6:19:43 PM: Request: 
+7/26/2025 6:19:43 PM: Request: 
+7/26/2025 6:19:43 PM: Error: Unable to write data to the transport connection: An established connection was aborted by the software in your host machine.
+7/26/2025 6:19:43 PM: Error: Unable to write data to the transport connection: An established connection was aborted by the software in your host machine.
+7/26/2025 6:23:13 PM: Request: GET /weather?city=Bucharest HTTP/1.1
+7/26/2025 6:23:13 PM: Fetching API data for Bucharest
+7/26/2025 6:23:25 PM: Request: GET /weather?city=London HTTP/1.1
+7/26/2025 6:23:25 PM: Fetching API data for London
+7/26/2025 6:23:25 PM: Request: GET /weather?city=London HTTP/1.1
+7/26/2025 6:23:25 PM: Cache hit for London
+7/26/2025 6:23:25 PM: Request: GET /weather?city=London HTTP/1.1
+7/26/2025 6:23:25 PM: Cache hit for London
+7/26/2025 6:24:40 PM: Request: GET /weather?city=Paris HTTP/1.1
+7/26/2025 6:24:40 PM: Fetching API data for Paris
+7/26/2025 6:26:14 PM: Request: GET /weather?city=Paris HTTP/1.1
+7/26/2025 6:26:14 PM: Fetching API data for Paris
+7/26/2025 6:27:30 PM: Request: 
+7/26/2025 6:27:30 PM: Request: 
+7/26/2025 6:27:30 PM: Error: Unable to write data to the transport connection: An established connection was aborted by the software in your host machine.
+7/26/2025 6:27:30 PM: Error: Unable to write data to the transport connection: An established connection was aborted by the software in your host machine.
+7/26/2025 6:27:31 PM: Request: GET /weather?city=Berlin HTTP/1.1
+7/26/2025 6:27:31 PM: Fetching API data for Berlin
+7/26/2025 6:27:36 PM: Request: GET /weather?city=Berlin HTTP/1.1
+7/26/2025 6:27:36 PM: Cache hit for Berlin
+7/26/2025 6:27:44 PM: Request: GET /weather?city=Berlin HTTP/1.1
+7/26/2025 6:27:44 PM: Cache hit for Berlin
+7/26/2025 6:27:46 PM: Request: GET /weather?city=Berlin HTTP/1.1
+7/26/2025 6:27:46 PM: Cache hit for Berlin
+7/26/2025 6:27:47 PM: Request: GET /weather?city=Berlin HTTP/1.1
+7/26/2025 6:27:47 PM: Cache hit for Berlin
+7/26/2025 6:27:48 PM: Request: GET /weather?city=Berlin HTTP/1.1
+7/26/2025 6:27:48 PM: Cache hit for Berlin
+7/26/2025 6:28:16 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:28:16 PM: Fetching API data for Belgrade
+7/26/2025 6:28:37 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:28:37 PM: Cache hit for Belgrade
+7/26/2025 6:28:51 PM: Request: GET /weather?city=Madrid HTTP/1.1
+7/26/2025 6:28:51 PM: Fetching API data for Madrid
+7/26/2025 6:29:02 PM: Request: GET /weather?city=Madrid HTTP/1.1
+7/26/2025 6:29:02 PM: Cache hit for Madrid
+7/26/2025 6:29:07 PM: Request: GET /weather?city=Berlin HTTP/1.1
+7/26/2025 6:29:07 PM: Cache hit for Berlin
+7/26/2025 6:29:16 PM: Request: GET /weather?city=London HTTP/1.1
+7/26/2025 6:29:16 PM: Fetching API data for London
+7/26/2025 6:29:19 PM: Request: GET /weather?city=London HTTP/1.1
+7/26/2025 6:29:19 PM: Cache hit for London
+7/26/2025 6:29:31 PM: Request: GET /weather?city=Madrid HTTP/1.1
+7/26/2025 6:29:31 PM: Cache hit for Madrid
+7/26/2025 6:29:36 PM: Request: GET /weather?city=Belgrade HTTP/1.1
+7/26/2025 6:29:36 PM: Cache hit for Belgrade
+7/26/2025 6:29:42 PM: Request: GET /weather?city=Paris HTTP/1.1
+7/26/2025 6:29:42 PM: Cache hit for Paris
+7/26/2025 6:29:55 PM: Request: GET /weather?city=Barcelona HTTP/1.1
+7/26/2025 6:29:55 PM: Fetching API data for Barcelona
